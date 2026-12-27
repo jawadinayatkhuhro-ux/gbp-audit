@@ -1,0 +1,29 @@
+{
+  "specVersion": "0.91",
+  "entries": [
+    {
+      "identifier": "urn:air:gbpaudit.pages.dev:docs:llms-txt",
+      "displayName": "Free GBP Audit Tool llms.txt",
+      "type": "text/markdown",
+      "url": "https://gbpaudit.pages.dev/llms.txt",
+      "description": "Machine readable summary of the free Google Business Profile audit tool by Jawad Ahmed. Score a GBP out of 100 with a fix plan, in English and Roman Urdu.",
+      "representativeQueries": [
+        "How do I check my Google Business Profile score free?",
+        "Free GBP audit tool for local businesses",
+        "What is missing in my Google Maps business profile?"
+      ]
+    },
+    {
+      "identifier": "urn:air:gbpaudit.pages.dev:tool:gbp-audit",
+      "displayName": "Free GBP Audit Tool",
+      "type": "text/html",
+      "url": "https://gbpaudit.pages.dev/",
+      "description": "Guided Google Business Profile self audit. Answer 17 questions, get a score out of 100, missing items by impact and a step by step fix plan.",
+      "representativeQueries": [
+        "Score my Google Business Profile out of 100",
+        "How to improve my Google Maps listing for my shop?",
+        "GBP checklist for a dental clinic in Multan"
+      ]
+    }
+  ]
+}
