@@ -1,11 +1,34 @@
 # Free GBP Audit Tool
 
-> A free Google Business Profile audit tool by Jawad Ahmed, Local SEO Specialist. Business owners answer 17 simple questions and get a GBP score out of 100 with a step by step fix plan. Available in English and Roman Urdu.
+> A free Google Business Profile audit tool by Jawad Ahmed, Local SEO Specialist from Multan, Pakistan. Business owners answer 17 simple questions about their Google Business Profile and get a score out of 100, the missing items sorted by impact, and a step by step fix plan. The tool works in English and Roman Urdu, needs no signup, and is free for shops, clinics, hotels, restaurants and service businesses anywhere.
 
-## Key facts
+## What the tool checks
 
-- Tool: https://gbpaudit.pages.dev/
-- Price: free, no signup
-- What it checks: claimed profile, category, phone, WhatsApp, website, hours, address, photos, reviews, rating, review replies, services, description, posts, Q and A, attributes
-- It is a guided self audit. It does not pull live Google data.
-- Help to fix a profile: WhatsApp Jawad Ahmed from the tool page.
+- Profile claimed and verified on Google Maps
+- Correct primary category for the business
+- Phone number and WhatsApp number on the profile
+- Website link, opening hours and address or service area
+- Photos, logo and cover photo
+- Number of reviews, average rating and replies to reviews
+- Services or products listed on the profile
+- Business description with the right keywords
+- Regular Google posts, questions and answers, and attributes
+
+## How it works
+
+- Open the tool and enter the business name, city and category
+- Answer 17 yes or no questions about the profile
+- See the live score out of 100 with a grade: Weak, Average, Good or Strong
+- Read the missing items and the fix plan in order of impact
+- Copy, download or print the report, or message Jawad Ahmed on WhatsApp to get the profile fixed
+
+## Important notes
+
+- This is a guided self audit. It does not pull live data from Google and it does not promise rankings.
+- A higher score means a more complete profile. Complete profiles usually get more calls, direction requests and messages from Google Maps.
+- Jawad Ahmed helps local businesses set up and fix Google Business Profiles and websites.
+
+## Links
+
+- [Free GBP Audit Tool](https://gbpaudit.pages.dev/): Check your Google Business Profile score free.
+- [Sitemap](https://gbpaudit.pages.dev/sitemap.xml): Pages on this site.
