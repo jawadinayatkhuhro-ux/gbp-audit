@@ -1,0 +1,11 @@
+# Free GBP Audit Tool
+
+> A free Google Business Profile audit tool by Jawad Ahmed, Local SEO Specialist. Business owners answer 17 simple questions and get a GBP score out of 100 with a step by step fix plan. Available in English and Roman Urdu.
+
+## Key facts
+
+- Tool: https://gbpaudit.pages.dev/
+- Price: free, no signup
+- What it checks: claimed profile, category, phone, WhatsApp, website, hours, address, photos, reviews, rating, review replies, services, description, posts, Q and A, attributes
+- It is a guided self audit. It does not pull live Google data.
+- Help to fix a profile: WhatsApp Jawad Ahmed from the tool page.
